@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artı Rehabilitasyon Beyşehir | Özel Beyşehir Artı Özel Eğitim ve Rehabilitasyon Merkezi</title>
+  <meta name="description" content="Konya Beyşehir'de Millî Eğitim Bakanlığı onaylı özel eğitim ve rehabilitasyon hizmetleri. Öğrenme güçlüğü, dil ve konuşma, otizm, bedensel ve zihinsel destek eğitim programları." />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="antialiased selection:bg-[#2D6A4F]/15 selection:text-[#2D6A4F]">
+
+  <!-- Üst Bilgi Şeridi -->
+  <div class="bg-[#2D6A4F] text-white text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#B7E4C7]"></i>
+          Yeni Mah. 41353. Sk. No: 2/1, Beyşehir / Konya
+        </span>
+        <span class="hidden md:inline-flex items-center gap-1.5">
+          <i data-lucide="clock" class="w-3.5 h-3.5 text-[#B7E4C7]"></i>
+          Pzt – Cmt: 08:00 – 17:00
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+903325120332" class="inline-flex items-center gap-1.5 hover:text-[#B7E4C7] transition-colors font-medium">
+          <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+          (0332) 512 03 32
+        </a>
+        <a href="https://www.instagram.com/arti_rehabilitasyon_beysehir/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-[#B7E4C7] transition-colors font-medium">
+          <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+          @arti_rehabilitasyon_beysehir
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sabit Navigasyon -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-[#E6E0D8]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="#hero" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-[#2D6A4F] text-white flex items-center justify-center shadow-sm group-hover:bg-[#1B4332] transition-colors">
+            <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <span class="block text-base sm:text-lg font-bold tracking-tight text-[#1F2933] leading-tight">Artı Rehabilitasyon</span>
+            <span class="block text-[11px] font-medium text-[#52606D] tracking-wide uppercase">Beyşehir · Özel Eğitim Merkezi</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-[#3E4C59]">
+          <a href="#hakkimizda" class="hover:text-[#2D6A4F] transition-colors">Hakkımızda</a>
+          <a href="#programlar" class="hover:text-[#2D6A4F] transition-colors">Eğitim Programları</a>
+          <a href="#surec" class="hover:text-[#2D6A4F] transition-colors">Kayıt Süreci</a>
+          <a href="#sss" class="hover:text-[#2D6A4F] transition-colors">S.S.S.</a>
+          <a href="#iletisim" class="hover:text-[#2D6A4F] transition-colors">İletişim</a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="#iletisim" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#2D6A4F] text-white text-sm font-semibold hover:bg-[#1B4332] transition-colors shadow-sm">
+            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+            Ön Değerlendirme Al
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Menüyü aç" class="lg:hidden p-2 rounded-lg text-[#1F2933] hover:bg-[#EDE8E0] transition-colors">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobil Menü -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#E6E0D8] bg-[#FAF8F5] px-4 py-4 space-y-2">
+      <a href="#hakkimizda" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-[#1F2933] hover:bg-[#EDE8E0]">Hakkımızda</a>
+      <a href="#programlar" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-[#1F2933] hover:bg-[#EDE8E0]">Eğitim Programları</a>
+      <a href="#surec" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-[#1F2933] hover:bg-[#EDE8E0]">Kayıt Süreci</a>
+      <a href="#sss" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-[#1F2933] hover:bg-[#EDE8E0]">Sıkça Sorulan Sorular</a>
+      <a href="#iletisim" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-[#1F2933] hover:bg-[#EDE8E0]">İletişim</a>
+      <div class="pt-2">
+        <a href="#iletisim" class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#2D6A4F] text-white text-sm font-semibold">
+          <i data-lucide="calendar-check" class="w-4 h-4"></i>
+          Ön Değerlendirme Al
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Bölümü -->
+  <section id="hero" class="relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#E9F5EE] border border-[#B7E4C7] text-[#1B4332] text-xs font-semibold">
+            <i data-lucide="award" class="w-4 h-4 text-[#2D6A4F]"></i>
+            M.E.B. Onaylı Özel Eğitim ve Rehabilitasyon Merkezi
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1F2933] tracking-tight leading-[1.15]">
+            Her Çocuğun Potansiyeline <span class="text-[#2D6A4F]">Bilimsel ve Sevgi Dolu</span> Dokunuş
+          </h1>
+
+          <p class="text-base sm:text-lg text-[#52606D] leading-relaxed">
+            <strong>Özel Beyşehir Artı Özel Eğitim ve Rehabilitasyon Merkezi</strong> olarak; bireye özgü destek eğitim programlarımız, deneyimli uzman kadromuz ve sıcak öğrenme ortamımızla Beyşehir'deki ailelerimizin yanındayız.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#iletisim" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#2D6A4F] text-white text-sm sm:text-base font-semibold hover:bg-[#1B4332] transition-colors shadow-md shadow-[#2D6A4F]/15">
+              <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+              Ücretsiz Ön Görüşme
+            </a>
+            <a href="#programlar" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white border border-[#D8D0C5] text-[#1F2933] text-sm sm:text-base font-semibold hover:bg-[#F3EFEA] transition-colors">
+              Programları İncele
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-[#E6E0D8]">
+            <div>
+              <div class="text-xl sm:text-2xl font-bold text-[#2D6A4F] flex items-center gap-1">
+                5,0 <i data-lucide="star" class="w-4 h-4 fill-[#D97757] text-[#D97757]"></i>
+              </div>
+              <div class="text-xs text-[#52606D] mt-0.5">13 Google Değerlendirmesi</div>
+            </div>
+            <div>
+              <div class="text-xl sm:text-2xl font-bold text-[#2D6A4F]">5 Modül</div>
+              <div class="text-xs text-[#52606D] mt-0.5">MEB Onaylı Program</div>
+            </div>
+            <div>
+              <div class="text-xl sm:text-2xl font-bold text-[#2D6A4F]">6 Gün</div>
+              <div class="text-xs text-[#52606D] mt-0.5">Pzt – Cmt (08:00–17:00)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl shadow-[#2D6A4F]/10 border border-[#E6E0D8] bg-white">
+            <img
+              src="assets/images/hero.jpg"
+              alt="Artı Rehabilitasyon Beyşehir modern eğitim ve duyu bütünleme alanı"
+              class="w-full h-auto object-cover aspect-video"
+            />
+            <div class="p-4 sm:p-5 bg-white/95 border-t border-[#E6E0D8] flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-[#FDF0EB] text-[#D97757] flex items-center justify-center">
+                  <i data-lucide="instagram" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-[#52606D]">Güncel Etkinlikler ve Paylaşımlar</div>
+                  <div class="text-sm font-semibold text-[#1F2933]">@arti_rehabilitasyon_beysehir</div>
+                </div>
+              </div>
+              <a href="https://www.instagram.com/arti_rehabilitasyon_beysehir/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#F3EFEA] hover:bg-[#E6E0D8] text-xs font-semibold text-[#1F2933] transition-colors">
+                Instagram'da Takip Et
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hakkımızda Bölümü -->
+  <section id="hakkimizda" class="py-16 sm:py-20 bg-white border-y border-[#E6E0D8]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="rounded-3xl overflow-hidden border border-[#E6E0D8] shadow-lg">
+            <img
+              src="assets/images/classroom.jpg"
+              alt="Bireysel ve grup eğitim odası"
+              class="w-full h-auto object-cover aspect-[4/3]"
+            />
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#D97757]">
+            <span class="w-6 h-0.5 bg-[#D97757] rounded-full"></span>
+            Kurumumuz Hakkında
+          </div>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1F2933] leading-tight">
+            Bireysel İhtiyaçlara Uygun, Güvenilir ve Sıcak Bir Eğitim Yuvası
+          </h2>
+          <p class="text-[#52606D] leading-relaxed">
+            Özel Beyşehir Artı Özel Eğitim ve Rehabilitasyon Merkezi, Millî Eğitim Bakanlığı Özel Öğretim Kurumları Genel Müdürlüğü bünyesinde onaylı programlarla hizmet vermektedir. Her öğrencimizin gelişim hızını, güçlü yönlerini ve ihtiyaçlarını merkeze alarak bireyselleştirilmiş eğitim planları (BEP) hazırlıyoruz.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-[#FAF8F5] border border-[#E6E0D8] flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#E9F5EE] text-[#2D6A4F] flex items-center justify-center shrink-0">
+                <i data-lucide="user-check" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-sm text-[#1F2933]">Bireysel & Grup Eğitim</h3>
+                <p class="text-xs text-[#52606D] mt-1 leading-relaxed">Öğrencinin düzeyine göre birebir seanslar ve sosyalleşmeyi destekleyen grup çalışmaları.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#FAF8F5] border border-[#E6E0D8] flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#FDF0EB] text-[#D97757] flex items-center justify-center shrink-0">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-sm text-[#1F2933]">Aile İş Birliği</h3>
+                <p class="text-xs text-[#52606D] mt-1 leading-relaxed">Ev içi destek ve düzenli gelişim geri bildirimleriyle ailelerle sürekli iletişim.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#FAF8F5] border border-[#E6E0D8] flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#E9F5EE] text-[#2D6A4F] flex items-center justify-center shrink-0">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-sm text-[#1F2933]">Güvenli Fiziksel Ortam</h3>
+                <p class="text-xs text-[#52606D] mt-1 leading-relaxed">Doğal ışık alan, ergonomik ve yaş gruplarına uygun materyallerle donatılmış sınıflar.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#FAF8F5] border border-[#E6E0D8] flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#FDF0EB] text-[#D97757] flex items-center justify-center shrink-0">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-sm text-[#1F2933]">Devlet Destekli Eğitim</h3>
+                <p class="text-xs text-[#52606D] mt-1 leading-relaxed">RAM raporu kapsamında M.E.B. destekli ücretsiz seans imkanları hakkında rehberlik.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eğitim Programları -->
+  <section id="programlar" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div class="max-w-2xl space-y-3">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#2D6A4F]">
+            <span class="w-6 h-0.5 bg-[#2D6A4F] rounded-full"></span>
+            M.E.B. Onaylı Destek Eğitim Programları
+          </div>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1F2933]">
+            Uzmanlık Alanlarımız ve Programlarımız
+          </h2>
+          <p class="text-sm sm:text-base text-[#52606D]">
+            Millî Eğitim Bakanlığı Özel Öğretim Kurumları Genel Müdürlüğü kayıtlarında yer alan resmi destek eğitim modüllerimiz.
+          </p>
+        </div>
+
+        <!-- Filtre Butonları -->
+        <div class="inline-flex p-1 rounded-xl bg-[#EDE8E0] border border-[#E6E0D8] self-start">
+          <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-[#1F2933] shadow-sm transition-all">
+            Tümü (5)
+          </button>
+          <button type="button" data-filter="bireysel-grup" class="filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-[#52606D] hover:text-[#1F2933] transition-all">
+            Bireysel – Grup (4)
+          </button>
+          <button type="button" data-filter="bireysel" class="filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-[#52606D] hover:text-[#1F2933] transition-all">
+            Bireysel (1)
+          </button>
+        </div>
+      </div>
+
+      <div id="programs-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- JS ile doldurulacak -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Kayıt ve Değerlendirme Süreci -->
+  <section id="surec" class="py-16 sm:py-20 bg-[#2D6A4F] text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl space-y-3 mb-12">
+        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#B7E4C7]">
+          <span class="w-6 h-0.5 bg-[#B7E4C7] rounded-full"></span>
+          Adım Adım Başvuru
+        </div>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold">
+          Eğitime Başlama Süreci Nasıl İşler?
+        </h2>
+        <p class="text-sm sm:text-base text-[#D8F3DC]">
+          İlk görüşmeden bireyselleştirilmiş eğitim planının uygulanmasına kadar her adımda yanınızdayız.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-[#D97757] text-white font-bold flex items-center justify-center">01</div>
+          <h3 class="font-bold text-lg">Ön Görüşme</h3>
+          <p class="text-sm text-[#D8F3DC] leading-relaxed">Merkezimizi ziyaret ederek veya telefonla arayarak çocuğunuzun ihtiyaçları hakkında ön bilgi alın.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-[#D97757] text-white font-bold flex items-center justify-center">02</div>
+          <h3 class="font-bold text-lg">RAM Değerlendirmesi</h3>
+          <p class="text-sm text-[#D8F3DC] leading-relaxed">Rehberlik ve Araştırma Merkezi (RAM) randevu ve raporlama süreçlerinde ailemize yol gösteriyoruz.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-[#D97757] text-white font-bold flex items-center justify-center">03</div>
+          <h3 class="font-bold text-lg">BEP Planlaması</h3>
+          <p class="text-sm text-[#D8F3DC] leading-relaxed">Öğrencinin güçlü yönleri ve gelişim hedefleri doğrultusunda Bireyselleştirilmiş Eğitim Programı hazırlanır.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-[#D97757] text-white font-bold flex items-center justify-center">04</div>
+          <h3 class="font-bold text-lg">Düzenli Seans & Takip</h3>
+          <p class="text-sm text-[#D8F3DC] leading-relaxed">Planlanan seanslar uygulanır, gelişim basamakları aile ile düzenli olarak paylaşılır.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sıkça Sorulan Sorular -->
+  <section id="sss" class="py-16 sm:py-20 bg-white border-b border-[#E6E0D8]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center space-y-3 mb-12">
+        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#D97757]">
+          Merak Edilenler
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#1F2933]">Sıkça Sorulan Sorular</h2>
+        <p class="text-sm sm:text-base text-[#52606D]">Kayıt, rapor ve eğitim süreçleriyle ilgili en çok sorulan sorular.</p>
+      </div>
+
+      <div id="faq-list" class="space-y-3">
+        <!-- JS ile doldurulacak -->
+      </div>
+    </div>
+  </section>
+
+  <!-- İletişim & Randevu Talebi -->
+  <section id="iletisim" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-5 space-y-6">
+          <div class="space-y-3">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#2D6A4F]">
+              <span class="w-6 h-0.5 bg-[#2D6A4F] rounded-full"></span>
+              Bize Ulaşın
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#1F2933]">İletişim ve Konum Bilgileri</h2>
+            <p class="text-sm sm:text-base text-[#52606D]">
+              Sorularınız ve ön değerlendirme randevusu için kurumumuzu ziyaret edebilir veya telefon numaralarımızdan bize ulaşabilirsiniz.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="p-4 rounded-2xl bg-white border border-[#E6E0D8] flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#E9F5EE] text-[#2D6A4F] flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-[#52606D]">Adres</div>
+                <p class="text-sm font-medium text-[#1F2933] mt-0.5">
+                  Yeni Mah. 41353. Sk. Tekin Apt Sitesi No: 2 İç Kapı No: 1, Beyşehir / Konya
+                </p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border border-[#E6E0D8] flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#E9F5EE] text-[#2D6A4F] flex items-center justify-center shrink-0">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-[#52606D]">Telefon</div>
+                <div class="mt-0.5 space-y-1">
+                  <a href="tel:+903325120332" class="block text-sm font-semibold text-[#2D6A4F] hover:underline">(0332) 512 03 32</a>
+                  <a href="tel:+905325532000" class="block text-sm font-semibold text-[#2D6A4F] hover:underline">(0532) 553 20 00</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border border-[#E6E0D8] flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-[#FDF0EB] text-[#D97757] flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-[#52606D]">Çalışma Saatleri</div>
+                <p class="text-sm font-medium text-[#1F2933] mt-0.5">Pazartesi – Cumartesi: 08:00 – 17:00</p>
+                <p class="text-xs text-[#52606D]">Pazar: Kapalı</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white border border-[#E6E0D8] flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-[#FDF0EB] text-[#D97757] flex items-center justify-center shrink-0">
+                  <i data-lucide="instagram" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold uppercase tracking-wider text-[#52606D]">Instagram</div>
+                  <div class="text-sm font-semibold text-[#1F2933]">@arti_rehabilitasyon_beysehir</div>
+                </div>
+              </div>
+              <a href="https://www.instagram.com/arti_rehabilitasyon_beysehir/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-[#2D6A4F] text-white text-xs font-semibold hover:bg-[#1B4332] transition-colors">
+                Profili Aç
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="p-6 sm:p-8 rounded-3xl bg-white border border-[#E6E0D8] shadow-sm">
+            <h3 class="text-xl font-bold text-[#1F2933]">Ön Değerlendirme ve Bilgi Formu</h3>
+            <p class="text-sm text-[#52606D] mt-1">Bilgilerinizi bırakın, eğitim koordinatörümüz sizi en kısa sürede arasın.</p>
+
+            <form id="contact-form" class="mt-6 space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="parent-name" class="block text-xs font-semibold text-[#3E4C59] mb-1.5">Veli Adı Soyadı *</label>
+                  <input id="parent-name" type="text" required placeholder="Örn. Ayşe Yılmaz" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0C5] bg-[#FAF8F5] text-sm focus:outline-none focus:ring-2 focus:ring-[#2D6A4F]/30 focus:border-[#2D6A4F]" />
+                </div>
+                <div>
+                  <label for="parent-phone" class="block text-xs font-semibold text-[#3E4C59] mb-1.5">Telefon Numarası *</label>
+                  <input id="parent-phone" type="tel" required placeholder="05XX XXX XX XX" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0C5] bg-[#FAF8F5] text-sm focus:outline-none focus:ring-2 focus:ring-[#2D6A4F]/30 focus:border-[#2D6A4F]" />
+                </div>
+              </div>
+
+              <div>
+                <label for="program-select" class="block text-xs font-semibold text-[#3E4C59] mb-1.5">İlgilenilen Destek Programı</label>
+                <select id="program-select" class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0C5] bg-[#FAF8F5] text-sm focus:outline-none focus:ring-2 focus:ring-[#2D6A4F]/30 focus:border-[#2D6A4F]">
+                  <option value="Öğrenme Güçlüğü Destek Programı">Öğrenme Güçlüğü Olan Bireyler İçin Destek Eğitim Programı</option>
+                  <option value="Dil ve Konuşma Bozukluğu Destek Programı">Dil ve Konuşma Bozukluğu Olan Bireyler İçin Destek Eğitim Programı</option>
+                  <option value="Otizm Spektrum Bozukluğu Destek Programı">Otizm Spektrum Bozukluğu Olan Bireyler İçin Destek Eğitim Programı</option>
+                  <option value="Bedensel Yetersizlik Destek Programı">Bedensel Yetersizliği Olan Bireyler İçin Destek Eğitim Programı</option>
+                  <option value="Zihinsel Yetersizlik Destek Programı">Zihinsel Yetersizliği Olan Bireyler İçin Destek Eğitim Programı</option>
+                  <option value="Genel Bilgi / Ön Değerlendirme">Genel Bilgi / Ön Değerlendirme İstiyorum</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="message-note" class="block text-xs font-semibold text-[#3E4C59] mb-1.5">Notunuz (Opsiyonel)</label>
+                <textarea id="message-note" rows="3" placeholder="Öğrencinin yaşı, RAM raporu durumu veya sormak istediğiniz sorular..." class="w-full px-4 py-2.5 rounded-xl border border-[#D8D0C5] bg-[#FAF8F5] text-sm focus:outline-none focus:ring-2 focus:ring-[#2D6A4F]/30 focus:border-[#2D6A4F]"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+                <span class="text-xs text-[#52606D]">* Ön görüşme randevuları ücretsizdir.</span>
+                <button type="submit" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#2D6A4F] text-white text-sm font-semibold hover:bg-[#1B4332] transition-colors shadow-sm">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  Talep Oluştur
+                </button>
+              </div>
+            </form>
+
+            <div id="form-success" class="hidden mt-5 p-4 rounded-2xl bg-[#E9F5EE] border border-[#B7E4C7] text-[#1B4332] text-sm flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-5 h-5 text-[#2D6A4F] shrink-0 mt-0.5"></i>
+              <div>
+                <div class="font-semibold">Talebiniz Hazırlandı</div>
+                <p id="form-success-text" class="text-xs mt-1 leading-relaxed"></p>
+                <div class="mt-3 flex flex-wrap gap-2">
+                  <a id="whatsapp-direct-link" href="https://wa.me/905325532000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#2D6A4F] text-white text-xs font-semibold hover:bg-[#1B4332]">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                    WhatsApp ile Gönder
+                  </a>
+                  <button id="reset-form-btn" type="button" class="px-3.5 py-1.5 rounded-lg bg-white border border-[#B7E4C7] text-xs font-semibold text-[#1B4332] hover:bg-[#F3EFEA]">
+                    Yeni Talep
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="bg-[#1F2933] text-[#CBD2D9] py-10 border-t border-[#323F4B]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-lg bg-[#2D6A4F] text-white flex items-center justify-center">
+          <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+        </div>
+        <span><strong class="text-white">Özel Beyşehir Artı Özel Eğitim ve Rehabilitasyon Merkezi</strong> · Beyşehir, Konya</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="tel:+903325120332" class="hover:text-white transition-colors">(0332) 512 03 32</a>
+        <a href="https://www.instagram.com/arti_rehabilitasyon_beysehir/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">@arti_rehabilitasyon_beysehir</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Program Detay Modalı -->
+  <div id="program-modal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-[#E6E0D8] relative">
+      <button id="close-modal-btn" type="button" aria-label="Kapat" class="absolute top-5 right-5 p-2 rounded-full hover:bg-[#F3EFEA] text-[#52606D]">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="modal-badge" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-[#E9F5EE] text-[#2D6A4F] mb-3"></div>
+      <h3 id="modal-title" class="text-xl font-bold text-[#1F2933] pr-8"></h3>
+      <p id="modal-desc" class="text-sm text-[#52606D] mt-3 leading-relaxed"></p>
+      <div class="mt-5 p-4 rounded-2xl bg-[#FAF8F5] border border-[#E6E0D8]">
+        <div class="text-xs font-semibold text-[#1F2933] mb-2">Program Kapsamındaki Odak Alanları:</div>
+        <ul id="modal-points" class="space-y-1.5 text-xs text-[#52606D]"></ul>
+      </div>
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <button id="modal-close-secondary" type="button" class="px-4 py-2.5 rounded-xl border border-[#D8D0C5] text-xs font-semibold text-[#3E4C59] hover:bg-[#FAF8F5]">
+          Kapat
+        </button>
+        <a id="modal-apply-link" href="#iletisim" class="px-5 py-2.5 rounded-xl bg-[#2D6A4F] text-white text-xs font-semibold hover:bg-[#1B4332] transition-colors">
+          Bu Program İçin Bilgi Al
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
